@@ -17,20 +17,20 @@ const Hero = () => {
               transition: "transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
             }}
           >
-            <div className="max-w-md ml-12">
-              <h1 className="text-4xl lg:text-5xl font-bold text-black tracking-tight">
+            <div className="max-w-md ml-12 mb-36">
+              <h1 className="text-4xl lg:text-7xl font-bold text-black tracking-tight">
                 PIXEL 10
               </h1>
-              <h1 className="text-4xl lg:text-5xl font-bold text-black mb-6 tracking-tight">
+              <h1 className="text-4xl lg:text-7xl font-bold text-black mb-6 tracking-tight">
                 SERIES
               </h1>
-              <p className="text-xl text-gray-700 leading-relaxed">
+              <p className="text-3xl text-gray-800 font-normal leading-relaxed">
                 Skins, cases and
               </p>
-              <p className="text-xl text-gray-700 leading-relaxed mb-8">
+              <p className="text-3xl text-gray-800 font-normal leading-relaxed mb-8">
                 glass: available now.
               </p>
-              <Button className="bg-black text-white hover:bg-gray-800 px-10 py-10 text-lg font-medium tracking-wider uppercase transition-colors">
+              <Button className="bg-black text-white hover:bg-gray-800 px-10 py-10 text-xl font-medium tracking-wider uppercase transition-colors">
                 TAKE A LOOK
               </Button>
             </div>

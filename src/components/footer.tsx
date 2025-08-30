@@ -14,7 +14,7 @@ const Footer = () => {
       <footer className="bg-black text-white mt-34">
         {/* Top Section with Newsletter */}
         <div className="px-6 py-8">
-          <div className="max-w-7xl mx-auto grid grid-cols-1 md:flex md:justify-between md:items-center gap-8 text-center">
+          <div className="max-w-7xl mx-auto grid grid-cols-1 md:flex md:justify-evenly md:items-center gap-8 text-center">
             <div className="flex flex-col items-center w-full md:items-center">
               <h2 className="text-md text-gray-400 mb-4">Meet our Robots</h2>
               <div className="flex justify-center space-x-8">
